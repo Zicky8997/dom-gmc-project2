@@ -1,0 +1,33 @@
+.container{
+    margin: 40px auto 0;
+    text-align: center;
+}
+
+#color-box {
+    width: 220px;
+    height: 220px;
+    background-color: #1A3D95;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+}
+
+#change-color-btn {
+    background-color: #82EB1D;
+    color: #1f2937;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#change-color-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+#change-color-btn:active {
+    transform: translateY(0);
+}
